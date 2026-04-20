@@ -1,0 +1,16 @@
+veracore-main/ground/incidents.jsonl
+veracore-main/ground/execution_path_inventory_current.json
+veracore-main/ground/execution_path_inventory_initial.json
+
+# SnapJump
+node_modules
+dist
+dist-ssr
+*.local
+.vite
+.env
+.env.local
+.DS_Store
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
